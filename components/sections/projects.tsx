@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { Dictionary } from "@/lib/dictionaries/pt";
 import { projects } from "@/lib/content/projects";
+import { images } from "@/lib/generated/images";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
 import { TiltCard } from "@/components/ui/tilt-card";
@@ -60,12 +61,12 @@ export function Projects({ dict }: { dict: Dictionary }) {
                       </div>
                       <div className="relative aspect-[16/10] overflow-hidden" style={{ backgroundColor: project.surface }}>
                         <Image
-                          src={project.image}
+                          src={images[project.image].src}
                           alt=""
                           fill
                           sizes="(min-width: 1024px) 56vw, 94vw"
-                          quality={90}
                           placeholder="blur"
+                          blurDataURL={images[project.image].blurDataURL}
                           className="object-cover transition-transform duration-[1.4s] ease-out-expo group-hover/tilt:scale-[1.03]"
                           style={{ objectPosition: project.focus ?? "50% 50%" }}
                         />

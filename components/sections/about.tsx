@@ -2,7 +2,7 @@ import Image from "next/image";
 import type { Dictionary } from "@/lib/dictionaries/pt";
 import type { Locale } from "@/lib/i18n";
 import { resumes } from "@/lib/site";
-import portrait from "@/public/assets/foto-perfil.png";
+import { images } from "@/lib/generated/images";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
 import { CountUp } from "@/components/ui/count-up";
@@ -24,11 +24,13 @@ export function About({ dict, locale }: { dict: Dictionary; locale: Locale }) {
             <TiltCard className="rounded-[1.25rem]" max={5}>
               <figure className="relative overflow-hidden rounded-[1.25rem] border border-white/[0.07] bg-[#2d2b2b]">
                 <Image
-                  src={portrait}
+                  src={images.portrait.src}
+                  width={images.portrait.width}
+                  height={images.portrait.height}
                   alt={t.photoAlt}
                   sizes="(min-width: 1024px) 38vw, (min-width: 768px) 50vw, 90vw"
                   placeholder="blur"
-                  quality={90}
+                  blurDataURL={images.portrait.blurDataURL}
                   className="aspect-[5/6] h-auto w-full object-cover object-top"
                 />
                 <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />

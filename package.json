@@ -5,6 +5,8 @@
   "description": "Portfólio de Gabriel Mancini Pinheiro — Full-Stack Software Engineer",
   "scripts": {
     "dev": "next dev",
+    "predev": "node scripts/optimize-images.mjs",
+    "images": "node scripts/optimize-images.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -29,6 +31,7 @@
     "@types/three": "^0.187.0",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }
