@@ -56,8 +56,8 @@ export const projects: Project[] = [
   },
   {
     id: "landing",
-    url: "https://landing_page_roberta.gmpsaas.com/",
-    domain: "landing_page_roberta.gmpsaas.com",
+    url: "https://roberta-gerenteparcerias.gmpsaas.com/",
+    domain: "roberta-gerenteparcerias.gmpsaas.com",
     image: "landing",
     surface: "#2b2f36",
   },
